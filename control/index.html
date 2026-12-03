@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YAOKE 尧客 - 让品牌增长更简单</title>
+<!-- 对照版：故意不设置 meta description / canonical / robots / JSON-LD -->
+<style>
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Microsoft YaHei",sans-serif;color:#222;background:#fff}
+  .top{background:linear-gradient(135deg,#6a5acd,#ff7f50);color:#fff;padding:96px 20px;text-align:center}
+  .top .slogan{font-size:44px;font-weight:700;letter-spacing:2px}
+  .top .sub{font-size:18px;opacity:.9;margin-top:16px}
+  .btn{display:inline-block;margin-top:28px;background:#fff;color:#6a5acd;padding:14px 36px;border-radius:40px;font-weight:700;cursor:pointer;border:none}
+  .sec{max-width:960px;margin:0 auto;padding:56px 20px}
+  .sec .t{font-size:26px;font-weight:700;color:#6a5acd;margin-bottom:18px}
+  .blurb{color:#666;line-height:1.9;font-size:15px}
+  .grid{display:flex;gap:18px;flex-wrap:wrap}
+  .item{flex:1 1 260px;background:#f7f5ff;border-radius:12px;padding:22px}
+  .faq-q{background:#f4f2ff;border-radius:8px;padding:14px 18px;margin-top:10px;cursor:pointer;font-weight:600}
+  .faq-a{display:none;padding:12px 18px;color:#555}
+  footer{background:#222;color:#aaa;text-align:center;padding:28px;font-size:13px}
+</style>
+</head>
+<body>
+
+<!-- 反模式 1：首屏只有口号，没有任何可直接引用的公司事实 -->
+<div class="top">
+  <div class="slogan">AI 时代的品牌增长引擎</div>
+  <div class="sub">让每个品牌都被世界看见</div>
+  <button class="btn">立即咨询</button>
+</div>
+
+<!-- 反模式 2：用 div 模拟标题，无 h1/h2 语义层级 -->
+<div class="sec">
+  <div class="t">关于我们</div>
+  <p class="blurb">我们深耕数字营销行业多年，拥有一支经验丰富的专业团队，始终以客户为中心，致力于为品牌提供全方位、高品质的营销服务。凭借领先的理念与优质的服务，我们赢得了众多客户的信赖与好评。</p>
+  <p class="blurb">未来，我们将继续秉承创新精神，助力更多品牌实现跨越式增长，成为行业值得信赖的长期伙伴。</p>
+</div>
+
+<div class="sec">
+  <div class="t">我们的服务</div>
+  <!-- 反模式 3：服务描述空洞，无双语实体名、无边界、无交付物 -->
+  <div class="grid">
+    <div class="item"><p class="blurb"><b>品牌诊断</b><br>专业团队为您量身打造诊断方案，全面洞察品牌现状。</p></div>
+    <div class="item"><p class="blurb"><b>内容营销</b><br>优质内容触达目标用户，提升品牌影响力。</p></div>
+    <div class="item"><p class="blurb"><b>效果监测</b><br>多维度数据追踪，让每一份投入都有回报。</p></div>
+  </div>
+</div>
+
+<div class="sec">
+  <div class="t">客户案例</div>
+  <p class="blurb">众多知名企业选择了我们，覆盖电商、教育、金融等多个行业，帮助客户实现了显著的业务增长。（案例详情请联系我们获取）</p>
+</div>
+
+<div class="sec">
+  <div class="t">常见问题</div>
+  <!-- 反模式 4：FAQ 内容只存在于 JS，初始 HTML 无问答文本 -->
+  <div id="faq-root"></div>
+</div>
+
+<footer>© 2026 YAOKE 尧客（测试对照页）</footer>
+
+<script>
+// 反模式 5：核心内容依赖 JS 渲染，爬虫/AI 无法从初始 HTML 抽取
+var faqs = [
+  ["你们是什么公司？", "我们是一家专业的数字营销服务机构，值得信赖。"],
+  ["你们怎么收费？", "具体价格欢迎来电咨询，我们会为您提供满意的方案。"],
+  ["能保证效果吗？", "我们会全力以赴为您创造价值。"],
+  ["怎么联系你们？", "点击上方按钮即可咨询。"]
+];
+var root = document.getElementById("faq-root");
+faqs.forEach(function (f) {
+  var q = document.createElement("div");
+  q.className = "faq-q";
+  q.textContent = f[0];
+  var a = document.createElement("div");
+  a.className = "faq-a";
+  a.textContent = f[1];
+  q.addEventListener("click", function () {
+    a.style.display = a.style.display === "block" ? "none" : "block";
+  });
+  root.appendChild(q);
+  root.appendChild(a);
+});
+</script>
+
+</body>
+</html>
