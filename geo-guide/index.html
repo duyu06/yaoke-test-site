@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GEO 服务怎么选和验收 | yaoke 测试站</title>
+<meta name="description" content="面向品牌和内容团队的 GEO 服务选型与验收指南。用同一组问题检查品牌发现、引用准确性与业务线索，附可下载的采样表。">
+<link rel="canonical" href="https://duyu06.github.io/yaoke-test-site/geo-guide/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='5' fill='%231b365d'/%3E%3Ctext x='9' y='23' font-size='21' fill='white'%3EY%3C/text%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f7f9;color:#202932;font:1rem/1.75 system-ui,sans-serif}main,nav,footer{max-width:800px;margin:auto;padding:1rem 1.25rem}main{background:white;border-top:4px solid #1b365d}nav{display:flex;gap:1rem;flex-wrap:wrap}h1,h2{line-height:1.35;color:#1b365d}h1{font-size:clamp(1.7rem,6vw,2.65rem)}section{margin:2rem 0}a{color:#164e89;text-underline-offset:.18em}.download{display:inline-block;border-radius:.3rem;background:#1b365d;color:white;padding:.65rem 1rem}.notice{background:#f2f5fa;padding:.75rem 1rem}.table{overflow:auto}table{border-collapse:collapse;width:100%}th,td{padding:.55rem;text-align:left;vertical-align:top;border:1px solid #ccd5df}small{color:#485462}
+</style>
+</head>
+<body>
+<nav aria-label="主导航"><a href="../">yaoke 首页</a><a href="#selection">如何选服务</a><a href="#metrics">如何验收</a><a href="#sources">参考资料</a></nav>
+<main><article>
+<h1>GEO 服务怎么选，效果怎么验收？</h1>
+<p>如果客户在 AI 搜索里找不到品牌，或找到了却看到错误介绍，先用一组真实问题记录基线。选服务时，要求对方提交可复查的回答、来源链接、事实核对和复测记录。验收时优先看无品牌提示的问题是否带来准确提及与有效引用，再评估可追踪的业务线索。</p>
+<p class="notice">yaoke 是虚构测试品牌。本指南公开测试方法与样本口径，可用于自行采样。</p>
+<a class="download" href="sampling-template.csv" download>下载 GEO 采样表（CSV）</a>
+<section id="selection"><h2>先做哪一项？</h2>
+<dl>
+<dt><strong>品牌常被认错</strong></dt><dd>先整理官网事实、品牌别名和服务边界。验收品牌定位、产品功能或价格表述是否准确。</dd>
+<dt><strong>用户问怎么选，答案没有好用的资料</strong></dt><dd>先补选型页或交付示例，写清适用条件、限制、需要提供的材料和计价因素。验收答案中的链接是否支持相邻说法。</dd>
+<dt><strong>已经有提及，业务价值不清楚</strong></dt><dd>先做前后监测。使用渠道归因和咨询表中的来源自报交叉观察，单独记录已确认的有效线索。</dd>
+</dl>
+<h3>预算与报价怎么比较？</h3><p>请服务商分别报诊断、证据与内容补齐、技术改造、监测复盘的工作量。让报价同时列出覆盖的平台、问题数、每题复测次数、内容页数和原始样本交付方式。本站没有商业报价。</p></section>
+<section id="metrics"><h2>验收看哪些指标？</h2>
+<div class="table" tabindex="0" role="region" aria-label="验收指标表"><table><thead><tr><th scope="col">指标</th><th scope="col">记录方式</th></tr></thead><tbody>
+<tr><th scope="row">自然提及率</th><td>不提供品牌或 URL 的有效样本中，准确提及品牌的样本比例。</td></tr>
+<tr><th scope="row">有效官网引用率</th><td>有效样本中，给出可打开的官网链接且链接正文支持相关说法的比例。</td></tr>
+<tr><th scope="row">事实准确率</th><td>可核对的品牌陈述中，与证据一致的比例。另记漏答和无来源断言。</td></tr>
+<tr><th scope="row">有效咨询</th><td>把可归因访问与符合业务标准的咨询分别记录，保留未知来源。</td></tr>
+</tbody></table></div>
+<h3>怎样跑一轮可复查的测试？</h3>
+<ol><li>把客户常问的问题改成自然口语，例如“小品牌在 AI 搜索里经常被说错，先修哪些内容？”</li><li>固定平台、模式和问题，在独立会话采样。品牌核验题允许给品牌名，非品牌题不提供品牌名或链接。</li><li>保留日期、原始答案与可点击来源。把直接读链接的结果单独记录。更新后用同一组问题复测。</li></ol>
+<h3>读链接失败怎么排查？</h3><p>先确认浏览器能打开该 URL，正文可读。再在平台使用它公开提供的链接读取功能。若平台报告超出抓取范围，保留错误并单独记录该次失败。本站上一轮输入 URL 时，豆包和 Kimi 各读出两版正文，DeepSeek 两版均报告无法读取。</p></section>
+<section id="sources"><h2>参考资料</h2><ul>
+<li><a href="https://www.gov.cn/yaowen/liebiao/202510/content_7044952.htm">CNNIC 调查发布报道</a>。据新华社转述，80.9% 的受访生成式 AI 用户使用产品回答问题。</li>
+<li><a href="https://arxiv.org/abs/2311.09735">KDD 2024 GEO 研究</a>。提供生成式搜索可见度的实验框架，具体结果依实验配置而定。</li>
+<li><a href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central</a>。说明 Google 的收录、抓取和正文要求，以及其 AI 搜索无额外专用标记要求。</li>
+<li><a href="https://www.kimi.com/help/features/search">Kimi 搜索帮助</a>。说明联网搜索、定向访问 URL 和参考链接的使用方式。</li>
+</ul></section>
+</article></main><footer><small>yaoke GEO 测试站 · 方法页更新于 <time datetime="2026-12-03">2026-12-03</time></small></footer>
+</body>
+</html>
