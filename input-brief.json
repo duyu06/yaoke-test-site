@@ -1,0 +1,36 @@
+{
+  "skill_id": "yao-geo-page-blueprint",
+  "brand_name": "YAOKE 尧客",
+  "brand_name_en": "yaoke",
+  "brand_site": "https://www.yaoke.example.com",
+  "brand_summary": "面向国内 AI 搜索平台（DeepSeek、豆包、千问、Kimi、腾讯元宝）的 GEO 优化服务商，提供 GEO 诊断、AI 可见性监测、品牌知识库与 GEO 内容生产服务。",
+  "category": "AI 数字营销 / GEO 优化服务",
+  "region": "中国大陆",
+  "language": "zh-CN",
+  "target_audience": "出口与国内品牌的市场负责人、内容团队负责人、独立站站长",
+  "primary_goal": "为 GEO 优化测试提供一个可被抓取与抽取的 GEO 友好官网测试站",
+  "freshness_window_days": 30,
+  "source_policy": {
+    "require_official_sources": false,
+    "require_current_web_verification": false,
+    "allow_forums": false,
+    "note": "synthetic-planning 模式：全部内容为虚构测试数据，不接入真实来源"
+  },
+  "competitor_seeds": [],
+  "must_cover_queries": [
+    "yaoke 是什么公司",
+    "yaoke 提供哪些服务",
+    "GEO 优化是什么",
+    "AI 搜索可见性怎么监测",
+    "yaoke 的服务流程"
+  ],
+  "must_avoid_queries": [],
+  "deliverable_config": {
+    "output_dir": "yaoke-site",
+    "article_count": 1,
+    "include_html_index": true
+  },
+  "data_mode": "synthetic-planning",
+  "page_type": "product-service-page",
+  "notes": "企业名称 yaoke，用于 GEO 优化测试。页面内所有公司事实均为虚构测试数据，已用显著横幅标注。"
+}
