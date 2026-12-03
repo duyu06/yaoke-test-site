@@ -1,0 +1,22 @@
+{
+  "run_id": "2026-12-03-yaoke-test-site",
+  "skill_id": "yao-geo-page-blueprint",
+  "data_mode": "synthetic-planning",
+  "page_type": "product-service-page",
+  "brand_name": "YAOKE 尧客",
+  "brand_slug": "yaoke",
+  "run_date": "2026-12-03",
+  "language": "zh-CN",
+  "deliverables": [
+    { "path": "index.html", "type": "html", "role": "GEO 友好测试官网首页" },
+    { "path": "input-brief.json", "type": "json", "role": "规范化输入快照" },
+    { "path": "manifest.json", "type": "json", "role": "运行元数据" },
+    { "path": "quality-report.json", "type": "json", "role": "自 review 与质量评分" },
+    { "path": "README.md", "type": "md", "role": "使用与后续测试指引" }
+  ],
+  "schema_entities": [
+    "Organization", "WebSite", "WebPage",
+    "Service (x4)", "FAQPage (x5 questions)"
+  ],
+  "notes": "全部公司事实为虚构测试数据；页面顶部有显著测试声明横幅；未使用 Article/Product/Review/BreadcrumbList（无对应真实正文或可见层级）。"
+}
