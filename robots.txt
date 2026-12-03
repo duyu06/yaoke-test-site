@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://duyu06.github.io/yaoke-test-site/sitemap.xml
