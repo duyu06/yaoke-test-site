@@ -6,4 +6,8 @@
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
+  <url>
+    <loc>https://duyu06.github.io/yaoke-test-site/geo-guide/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
 </urlset>
