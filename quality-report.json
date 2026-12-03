@@ -1,0 +1,30 @@
+{
+  "run_id": "2026-12-03-yaoke-test-site",
+  "checked_at": "2026-12-03",
+  "quality_gates": [
+    { "check": "首屏含直接答案与关键事实（非纯营销口号）", "result": "pass", "evidence": "hero 区 answer-box 提供「yaoke 是什么公司」直接答案 + 6 项事实卡（dl 结构）" },
+    { "check": "FAQ 真实可见，未藏于折叠脚本", "result": "pass", "evidence": "5 条 FAQ 以 .qa 区块直接渲染，FAQPage Schema 与正文一一对应" },
+    { "check": "事实卡使用语义结构而非纯视觉卡片", "result": "pass", "evidence": "dl.facts 使用 dt/dd；对比使用 table + caption + scope" },
+    { "check": "对比表前说明比较口径", "result": "pass", "evidence": "表 1 前注明「口径：优化对象、核心指标、交付物、时效性；概念性说明非实测数据」" },
+    { "check": "证据区含来源、核验日期、用途与对应模块", "result": "pass", "evidence": "表 2 证据台账；synthetic-planning 模式来源标注为本页测试设定" },
+    { "check": "Schema 不含正文没有的事实", "result": "pass", "evidence": "Organization/Service/FAQPage 字段均可回溯到正文文本；无评分、价格、评价、资质" },
+    { "check": "未伪造层级/评价/价格", "result": "pass", "evidence": "无 BreadcrumbList（无可见面包屑）、无 Review/Product Offer" },
+    { "check": "Schema @id 连接关系", "result": "pass", "evidence": "@graph 中 WebSite.publisher→Organization，WebPage.isPartOf/about 均用 @id 引用" },
+    { "check": "虚构数据显著标注", "result": "pass", "evidence": "顶部 test-banner 横幅 + 页脚声明 + 正文内（测试数据）标注" },
+    { "check": "标题层级与无障碍", "result": "pass", "evidence": "唯一 h1；h2/h3 顺序递进；section aria-labelledby；导航 aria-label；按钮 aria-label 说明演示性质" },
+    { "check": "移动端不溢出", "result": "pass", "evidence": "响应式 grid + 640px 断点" }
+  ],
+  "rubric_self_score": {
+    "direct_answer": 5,
+    "verifiability": 4,
+    "scannability": 5,
+    "structure_semantics": 5,
+    "honesty_synthetic_labeling": 5,
+    "note": "1-5 分自评；verifiability 扣 1 分因 synthetic-planning 模式无外部可核验来源，属模式固有限制"
+  },
+  "open_issues": [
+    "站点为纯静态单页，未接入真实域名 yaoke.example.com；JSON-LD 中的 URL 在真实上线时需替换",
+    "无真实表单后端；CTA 为演示按钮",
+    "后续可用 yao-geo-page-audit 对本站做 GEO 就绪诊断回归测试"
+  ]
+}
